@@ -9,7 +9,7 @@ For convenience, here's a YouTube [playlist](https://www.youtube.com/playlist?li
 
 #### Kinds of Invariants   
 [💡Abstract](https://cppunderthesea.nl/talk-abstracts/) 
-[📜Slides]() 
+[📜Slides](2026/Conferences/Kinds of Invariants - Victor Ciura - C++ Under the Sea 2026.pdf) 
 [🎞️Video]()  
 
 ### 🗺️ [Meeting C++ Conference](https://meetingcpp.com/2025/), Berlin (Germany) 
