@@ -3,22 +3,14 @@
 When I speak at a conference and it's recorded, I'll add a links here.  
 For convenience, here's a YouTube [playlist](https://www.youtube.com/playlist?list=PLHpVRUmBhNONTaidPUtcxHjKxUpNbyRBk) of my conference talks.  
 
-## Upcoming appearances (2026)...  
+## Upcoming appearances (2027)...  
 
-### 🗺️ [C++ Under the Sea](https://cppunderthesea.nl), Breda (NL) 
+### 🗺️ [Rust Nation UK](https://www.rustnationuk.com), London (UK) 
 
-#### Kinds of Invariants   
-[💡Abstract](https://cppunderthesea.nl/talk-abstracts/) 
-[📜Slides](2026/Conferences/Kinds of Invariants - Victor Ciura - C++ Under the Sea 2026.pdf) 
-[🎞️Video]()  
-
-### 🗺️ [Meeting C++ Conference](https://meetingcpp.com/2025/), Berlin (Germany) 
-
-#### Memory Allocator Amnesia   
-[💡Abstract](https://meetingcpp.com/mcpp/schedule/talkview.php?th=52d55201165f1c2f0bbb7a0338314a4bbcf7a449) 
+#### The Need for a Windows-first Compiler Codegen for Rust   
+[💡Abstract](https://www.rustnationuk.com/schedule) 
 [📜Slides]() 
 [🎞️Video]()  
-
 
 ### ... TBA  
 
@@ -63,8 +55,19 @@ For convenience, here's a YouTube [playlist](https://www.youtube.com/playlist?li
 [💡Abstract](https://ndctechtown.com/agenda/panel-rust-in-production-without-fear-0c76/0i6spnoju14) 
 [🎞️Video]()  
 
+### 🗺️ [C++ Under the Sea](https://cppunderthesea.nl), Breda (NL) 
 
-### ... 
+#### Kinds of Invariants   
+[💡Abstract](https://cppunderthesea.nl/talk-abstracts/) 
+[📜Slides](2026/Conferences/Kinds of Invariants - Victor Ciura - C++ Under the Sea 2026.pdf) 
+[🎞️Video]()  
+
+### 🗺️ [Meeting C++ Conference](https://meetingcpp.com/2025/), Berlin (Germany) 
+
+#### Memory Allocator Amnesia   
+[💡Abstract](https://meetingcpp.com/mcpp/schedule/talkview.php?th=52d55201165f1c2f0bbb7a0338314a4bbcf7a449) 
+[📜Slides]() 
+[🎞️Video]()  
 
 ---
 
