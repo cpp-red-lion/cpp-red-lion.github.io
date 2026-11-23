@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" font-family="Aptos, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#495057"/>
+    </marker>
+  </defs>
+
+  <!-- The four verbs -->
+  <polygon points="10,20 270,20 302,90 270,160 10,160" fill="#0b5c8a"/>
+  <polygon points="300,20 560,20 592,90 560,160 300,160 332,90" fill="#1c7ed6"/>
+  <polygon points="590,20 850,20 882,90 850,160 590,160 622,90" fill="#2f9e44"/>
+  <polygon points="880,20 1158,20 1190,90 1158,160 880,160 912,90" fill="#e8590c"/>
+  <g font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="150" y="101">STATE IT</text>
+    <text x="452" y="101">ENCODE IT</text>
+    <text x="742" y="101">ENFORCE IT</text>
+    <text x="1040" y="101">MONITOR IT</text>
+  </g>
+
+  <!-- One or two tools per step -->
+  <g font-size="23" fill="#212529" text-anchor="middle">
+    <text x="150" y="206">contracts, specs,</text>
+    <text x="150" y="240">a named owner</text>
+    <text x="452" y="206">types, constructors,</text>
+    <text x="452" y="240">partial states</text>
+    <text x="742" y="206">checks, analyzers,</text>
+    <text x="742" y="240">tests, mutants</text>
+    <text x="1040" y="206">violation telemetry,</text>
+    <text x="1040" y="240">reconciliation</text>
+  </g>
+
+  <!-- Feedback -->
+  <path d="M 1040 256 L 1040 296 L 150 296 L 150 262" fill="none" stroke="#495057" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#arrow-gray)"/>
+  <rect x="430" y="276" width="340" height="40" rx="20" fill="#ffffff"/>
+  <text x="600" y="304" font-size="23" font-style="italic" fill="#495057" text-anchor="middle">learn, then refine the promise</text>
+</svg>

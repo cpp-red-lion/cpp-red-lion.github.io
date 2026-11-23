@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="Aptos, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#495057"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f9e44"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/>
+    </marker>
+    <style>.mono { font-family: 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; }</style>
+  </defs>
+
+  <g text-anchor="middle">
+    <!-- Production code -->
+    <rect x="8" y="40" width="236" height="150" rx="14" fill="#e3f0f8" stroke="#0b5c8a" stroke-width="2.5"/>
+    <text x="126" y="82" font-size="24" font-weight="700" fill="#0b5c8a">PRODUCTION</text>
+    <text x="126" y="108" font-size="24" font-weight="700" fill="#0b5c8a">CODE</text>
+    <text x="126" y="152" font-size="24" class="mono" fill="#212529">cents &gt;= 50'00</text>
+
+    <!-- Mutant -->
+    <rect x="346" y="40" width="236" height="150" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="2.5"/>
+    <text x="464" y="94" font-size="24" font-weight="700" fill="#d9480f">MUTANT</text>
+    <text x="464" y="144" font-size="24" class="mono" fill="#212529">cents &gt; 50'00</text>
+
+    <!-- Decision -->
+    <polygon points="710,115 820,40 930,115 820,190" fill="#f8f9fa" stroke="#495057" stroke-width="2.5"/>
+    <text x="820" y="108" font-size="24" font-weight="700" fill="#343a40">any test</text>
+    <text x="820" y="136" font-size="24" font-weight="700" fill="#343a40">fails?</text>
+
+    <!-- Killed -->
+    <rect x="990" y="40" width="202" height="150" rx="14" fill="#ebfbee" stroke="#2f9e44" stroke-width="3"/>
+    <text x="1091" y="98" font-size="28" font-weight="700" fill="#2b8a3e">KILLED</text>
+    <text x="1091" y="140" font-size="24" fill="#212529">the suite</text>
+    <text x="1091" y="168" font-size="24" fill="#212529">noticed</text>
+
+    <!-- Survived: triage -->
+    <rect x="346" y="250" width="846" height="140" rx="14" fill="#fff5f5" stroke="#c92a2a" stroke-width="3"/>
+    <text x="769" y="292" font-size="27" font-weight="700" fill="#c92a2a">SURVIVED: triage it</text>
+    <rect x="364" y="314" width="240" height="52" rx="26" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+    <text x="484" y="348" font-size="24" fill="#212529">missing test?</text>
+    <rect x="626" y="314" width="286" height="52" rx="26" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+    <text x="769" y="348" font-size="24" fill="#212529">unstated invariant?</text>
+    <rect x="934" y="314" width="240" height="52" rx="26" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+    <text x="1054" y="348" font-size="24" fill="#212529">equivalent mutant?</text>
+  </g>
+
+  <!-- Arrows and their labels -->
+  <g stroke-width="3">
+    <line x1="247" y1="115" x2="340" y2="115" stroke="#495057" marker-end="url(#arrow-gray)"/>
+    <line x1="585" y1="115" x2="704" y2="115" stroke="#495057" marker-end="url(#arrow-gray)"/>
+    <line x1="932" y1="115" x2="984" y2="115" stroke="#2f9e44" marker-end="url(#arrow-green)"/>
+    <line x1="820" y1="192" x2="820" y2="244" stroke="#c92a2a" marker-end="url(#arrow-red)"/>
+  </g>
+  <g font-size="24" font-style="italic" fill="#495057" text-anchor="middle">
+    <text x="294" y="100">mutate</text>
+    <text x="644" y="100">run tests</text>
+  </g>
+  <text x="958" y="95" font-size="24" font-weight="700" fill="#2b8a3e" text-anchor="middle">yes</text>
+  <text x="834" y="226" font-size="24" font-weight="700" fill="#c92a2a">no</text>
+
+  <!-- The point -->
+  <g font-size="24" font-style="italic" fill="#495057">
+    <text x="8" y="296">a survivor is</text>
+    <text x="8" y="326">a question,</text>
+    <text x="8" y="356">not a verdict</text>
+  </g>
+</svg>

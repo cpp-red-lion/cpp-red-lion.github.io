@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 412" width="1200" height="412" font-family="Aptos, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0b5c8a"/>
+    </marker>
+    <style>.mono { font-family: 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; }</style>
+  </defs>
+
+  <g text-anchor="middle">
+    <rect x="5" y="10" width="224" height="284" rx="12" fill="#c3dff0" stroke="#0b5c8a" stroke-width="2.5"/>
+    <text x="117" y="64" font-size="27" font-weight="700" fill="#0b4f75">Types and APIs</text>
+    <line x1="25" y1="94" x2="209" y2="94" stroke="#0b5c8a" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="117" y="146" font-size="24" fill="#212529">interval, variant,</text>
+    <text x="117" y="190" font-size="24" fill="#212529">expected, RAII,</text>
+    <text x="117" y="234" font-size="24" fill="#212529">strong types</text>
+
+    <rect x="244" y="10" width="224" height="284" rx="12" fill="#d0e6f3" stroke="#0b5c8a" stroke-width="2.5"/>
+    <text x="356" y="64" font-size="27" font-weight="700" fill="#0b4f75">Compile time</text>
+    <line x1="264" y1="94" x2="448" y2="94" stroke="#0b5c8a" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="356" y="146" font-size="24" fill="#212529">concepts, -Werror,</text>
+    <text x="356" y="190" font-size="24" fill="#212529">thread safety,</text>
+    <text x="356" y="234" font-size="24" fill="#212529">clang-tidy</text>
+
+    <rect x="483" y="10" width="224" height="284" rx="12" fill="#dceaf5" stroke="#0b5c8a" stroke-width="2.5"/>
+    <text x="595" y="64" font-size="27" font-weight="700" fill="#0b4f75">Run time</text>
+    <line x1="503" y1="94" x2="687" y2="94" stroke="#0b5c8a" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="595" y="146" font-size="24" fill="#212529">contracts,</text>
+    <text x="595" y="190" font-size="24" fill="#212529">hardened library,</text>
+    <text x="595" y="234" font-size="24" fill="#212529">sanitizers</text>
+
+    <rect x="722" y="10" width="224" height="284" rx="12" fill="#e3f0f8" stroke="#0b5c8a" stroke-width="2.5"/>
+    <text x="834" y="64" font-size="27" font-weight="700" fill="#0b4f75">Tests</text>
+    <line x1="742" y1="94" x2="926" y2="94" stroke="#0b5c8a" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="834" y="146" font-size="24" fill="#212529">negative,</text>
+    <text x="834" y="190" font-size="24" fill="#212529">property, fuzz,</text>
+    <text x="834" y="234" font-size="24" fill="#212529">mutation</text>
+
+    <rect x="961" y="10" width="224" height="284" rx="12" fill="#eef5fa" stroke="#0b5c8a" stroke-width="2.5"/>
+    <text x="1073" y="64" font-size="27" font-weight="700" fill="#0b4f75">Production</text>
+    <line x1="981" y1="94" x2="1165" y2="94" stroke="#0b5c8a" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="1073" y="146" font-size="24" fill="#212529">telemetry,</text>
+    <text x="1073" y="190" font-size="24" fill="#212529">alerts, audits,</text>
+    <text x="1073" y="234" font-size="24" fill="#212529">owners</text>
+  </g>
+
+  <!-- Push left -->
+  <line x1="1182" y1="334" x2="18" y2="334" stroke="#0b5c8a" stroke-width="5" marker-end="url(#arrow-blue)"/>
+  <rect x="497" y="312" width="206" height="44" rx="22" fill="#ffffff" stroke="#0b5c8a" stroke-width="2.5"/>
+  <text x="600" y="343" font-size="25" font-weight="700" fill="#0b5c8a" text-anchor="middle">push it left</text>
+  <text x="5" y="394" font-size="23" font-weight="700" fill="#0b4f75">earlier: before the program runs</text>
+  <text x="1185" y="394" font-size="23" fill="#495057" text-anchor="end">later: real data, only the runs you see</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" font-family="Aptos, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/>
+    </marker>
+    <style>.mono { font-family: 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; }</style>
+  </defs>
+
+  <!-- The member function call -->
+  <g stroke="#868e96" stroke-width="2" stroke-dasharray="6 5">
+    <line x1="300" y1="44" x2="300" y2="262"/>
+    <line x1="1100" y1="44" x2="1100" y2="262"/>
+  </g>
+  <text x="300" y="32" font-size="24" font-weight="700" fill="#495057" text-anchor="middle">call</text>
+  <text x="1100" y="32" font-size="24" font-weight="700" fill="#495057" text-anchor="middle">return</text>
+  <text x="700" y="32" font-size="24" font-style="italic" fill="#495057" text-anchor="middle">inside a member function</text>
+
+  <!-- Lane 1: language rules -->
+  <text x="20" y="98" font-size="25" font-weight="700" fill="#0b5c8a">Language rules</text>
+  <text x="20" y="128" font-size="24" fill="#495057">every operation</text>
+  <rect x="300" y="72" width="800" height="64" rx="8" fill="#0b5c8a"/>
+  <text x="700" y="112" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">must hold at every step</text>
+
+  <!-- Lane 2: your invariant -->
+  <text x="20" y="208" font-size="25" font-weight="700" fill="#2b8a3e">Your invariant</text>
+  <text x="20" y="238" font-size="24" fill="#495057">between public calls</text>
+  <rect x="300" y="182" width="220" height="64" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
+  <text x="410" y="222" font-size="24" font-weight="700" fill="#2b8a3e" text-anchor="middle">holds on entry</text>
+  <rect x="520" y="182" width="360" height="64" fill="#fff4e6" stroke="#e8590c" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="700" y="222" font-size="24" font-weight="700" fill="#d9480f" text-anchor="middle">broken: <tspan class="mono">lo_</tspan> set, <tspan class="mono">hi_</tspan> not yet</text>
+  <rect x="880" y="182" width="220" height="64" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
+  <text x="990" y="222" font-size="24" font-weight="700" fill="#2b8a3e" text-anchor="middle">restored on exit</text>
+
+  <!-- The escape -->
+  <line x1="700" y1="250" x2="700" y2="290" stroke="#c92a2a" stroke-width="3.5" marker-end="url(#arrow-red)"/>
+  <text x="700" y="322" font-size="24" font-weight="700" fill="#c92a2a" text-anchor="middle">throw here, and the object escapes broken</text>
+</svg>

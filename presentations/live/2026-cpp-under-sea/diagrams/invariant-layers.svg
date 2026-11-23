@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 556" width="1200" height="556" font-family="Aptos, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <style>.mono { font-family: 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, monospace; }</style>
+  </defs>
+
+  <!-- Column headers -->
+  <g font-size="24" font-weight="700" fill="#495057" letter-spacing="1">
+    <text x="120" y="32" text-anchor="middle">LAYER</text>
+    <text x="268" y="32">ONE EXAMPLE</text>
+    <text x="868" y="32">OWNER / IF BROKEN</text>
+  </g>
+
+  <!-- Environment -->
+  <rect x="5" y="50" width="1190" height="92" rx="12" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2"/>
+  <rect x="5" y="50" width="230" height="92" rx="12" fill="#e9ecef"/>
+  <text x="120" y="106" font-size="27" font-weight="700" fill="#343a40" text-anchor="middle">Environment</text>
+  <text x="268" y="106" font-size="24" fill="#212529">config is sane; clocks are monotonic</text>
+  <text x="868" y="88" font-size="24" font-weight="700" fill="#343a40">the system, ops</text>
+  <text x="868" y="122" font-size="24" fill="#d9480f">outages, drift</text>
+
+  <!-- Concurrency -->
+  <rect x="5" y="150" width="1190" height="92" rx="12" fill="#f5f9fc" stroke="#9ec5de" stroke-width="2"/>
+  <rect x="5" y="150" width="230" height="92" rx="12" fill="#dceaf5"/>
+  <text x="120" y="206" font-size="27" font-weight="700" fill="#0b4f75" text-anchor="middle">Concurrency</text>
+  <text x="268" y="206" font-size="24" fill="#212529">no data races; one lock for both bounds</text>
+  <text x="868" y="175" font-size="24" font-weight="700" fill="#343a40">language + your design</text>
+  <text x="868" y="202" font-size="24" fill="#c92a2a">data race: UB</text>
+  <text x="868" y="229" font-size="24" fill="#d9480f">mixed snapshot: wrong</text>
+
+  <!-- State -->
+  <rect x="5" y="250" width="1190" height="92" rx="12" fill="#f5f9fc" stroke="#9ec5de" stroke-width="2"/>
+  <rect x="5" y="250" width="230" height="92" rx="12" fill="#d0e6f3"/>
+  <text x="120" y="306" font-size="27" font-weight="700" fill="#0b4f75" text-anchor="middle">State</text>
+  <text x="268" y="306" font-size="24" fill="#212529">connecting -&gt; connected; open before read</text>
+  <text x="868" y="288" font-size="24" font-weight="700" fill="#343a40">your types, protocols</text>
+  <text x="868" y="322" font-size="24" fill="#d9480f">wrong results; UB possible</text>
+
+  <!-- Data -->
+  <rect x="5" y="350" width="1190" height="92" rx="12" fill="#f5f9fc" stroke="#9ec5de" stroke-width="2"/>
+  <rect x="5" y="350" width="230" height="92" rx="12" fill="#c3dff0"/>
+  <text x="120" y="406" font-size="27" font-weight="700" fill="#0b4f75" text-anchor="middle">Data</text>
+  <text x="268" y="406" font-size="24" fill="#212529"><tspan class="mono">low &lt;= high</tspan>; units match; valid UTF-8</text>
+  <text x="868" y="388" font-size="24" font-weight="700" fill="#343a40">your types</text>
+  <text x="868" y="422" font-size="24" fill="#d9480f">wrong results; UB possible</text>
+
+  <!-- Memory -->
+  <rect x="5" y="450" width="1190" height="92" rx="12" fill="#eef5fa" stroke="#0b5c8a" stroke-width="2.5"/>
+  <rect x="5" y="450" width="230" height="92" rx="12" fill="#0b5c8a"/>
+  <text x="120" y="506" font-size="27" font-weight="700" fill="#ffffff" text-anchor="middle">Memory</text>
+  <text x="268" y="506" font-size="24" fill="#212529">in bounds; alive while used; the right type</text>
+  <text x="868" y="488" font-size="24" font-weight="700" fill="#343a40">the language</text>
+  <text x="868" y="522" font-size="24" font-weight="700" fill="#c92a2a">UB when accessed</text>
+</svg>
