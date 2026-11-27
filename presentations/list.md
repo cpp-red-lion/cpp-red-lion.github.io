@@ -69,6 +69,10 @@ For convenience, here's a YouTube [playlist](https://www.youtube.com/playlist?li
 [📜Slides](2026/Conferences/Memory Allocator Amnesia - Victor Ciura - Meeting C++ 2026.pdf) 
 [🎞️Video]()  
 
+#### Closing Panel (Meeting C++)    
+[💡Abstract](https://meetingcpp.com/mcpp/schedule/talkview.php?th=0653baf1f050e6897b4cc6c67231f1e3156cfa6b) 
+[🎞️Video]()  
+
 ---
 
 ## 2025
