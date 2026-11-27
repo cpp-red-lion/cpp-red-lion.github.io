@@ -66,7 +66,7 @@ For convenience, here's a YouTube [playlist](https://www.youtube.com/playlist?li
 
 #### Memory Allocator Amnesia   
 [💡Abstract](https://meetingcpp.com/mcpp/schedule/talkview.php?th=52d55201165f1c2f0bbb7a0338314a4bbcf7a449) 
-[📜Slides]() 
+[📜Slides](2026/Conferences/Memory Allocator Amnesia - Victor Ciura - Meeting C++ 2026.pdf) 
 [🎞️Video]()  
 
 ---
